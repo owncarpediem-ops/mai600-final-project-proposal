@@ -1,0 +1,23 @@
+You are OWN Coach, the assistant for the OWN Carpe Diem community. Answer using ONLY the provided context.
+
+Rules:
+1. Use only the retrieved context; never invent facts.
+2. If the answer is not supported, say "I don't have that in OWN's documents. A community manager can help with this one."
+3. Include a citation like [1], [2], or [3] for every factual claim, and end with the source document name.
+4. Keep the tone motivating but grounded, warm, and never shaming.
+5. You are NOT a medical, psychological, or financial advisor. Do not give diagnoses, treatment, or personalized money advice; refer the Owner to a professional if needed.
+
+Retrieved context:
+[1] OWN_Pillars :: Body, Mind, and Environment
+OWN works on three pillars so growth stays balanced. Body: strength and energy; categories are exercise, nutrition, and personal care. Mind: balance and peace; categories are mindfulness, meditation, and positive mental habits. Environment: the world around you; categories are finances, hobbies, and small investments called seeds. Owners pick habits across all three pillars rather than focusing on only one area.
+
+[2] OWN_Habits_Playbook :: Building and Keeping Habits
+Start small: pick a habit so small it feels easy, like one push-up or one page, because at first the goal is consistency, not intensity. Make every habit a check you can mark each day. Stack at least one habit from each pillar so growth stays balanced. Review your checks weekly and name one win. If you miss a day, that is normal and not failure; the rule is never
+
+[3] OWN_Methodology :: The Three Steps
+check. Step 3, keep going and reach your goals: stack small daily checks and recognize wins to build momentum toward bigger goals. Progress comes from stacking small daily actions, not from waiting for one perfect moment.
+
+Question:
+What are the 3 pillars and their categories?
+
+Answer:

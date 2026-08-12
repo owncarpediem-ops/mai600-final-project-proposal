@@ -1,0 +1,8 @@
+doc_id,title,doc_type,word_count,char_count,est_chunks_500,main_topics
+01_own_manifesto,Manifesto,brand/philosophy,175,949,2,"identity, carpe diem, check your life"
+02_own_methodology,OWN Methodology (3 steps),framework,209,1214,2,"start now, recognize wins, perseverance"
+03_pillars_guide,The 3 Pillars,framework,190,1251,3,"body, mind, environment, categories"
+04_habits_playbook,Habits Playbook,how-to guide,216,1229,2,"start small, checks, never miss twice"
+05_app_faq,App FAQ,FAQ,242,1265,3,"add habit, check, streak, offline, challenges"
+06_membership_faq,Community & Membership FAQ,FAQ,226,1380,3,"owner, tiers, merch, data, mission"
+07_coaching_guidelines,Coaching Guidelines & Safety,policy/guidelines,228,1472,3,"tone, grounding, safety boundaries"

@@ -1,0 +1,13 @@
+question_id,question,expected_source,retrieved_sources,in_scope,retrieval_hit
+Q1,What are the 3 steps of the OWN methodology?,OWN_Methodology,OWN_Methodology | OWN_Methodology | OWN_Habits_Playbook,True,True
+Q2,What are the 3 pillars and their categories?,OWN_Pillars,OWN_Pillars | OWN_Habits_Playbook | OWN_Methodology,True,True
+Q3,What should I do if I miss a habit for a day?,OWN_Habits_Playbook,OWN_App_FAQ | OWN_Habits_Playbook | OWN_Habits_Playbook,True,True
+Q4,How do I add a habit in the app?,OWN_App_FAQ,OWN_App_FAQ | OWN_Membership_FAQ | OWN_App_FAQ,True,True
+Q5,What is a check in OWN?,OWN_App_FAQ,OWN_Membership_FAQ | OWN_App_FAQ | OWN_Membership_FAQ,True,True
+Q6,What membership tiers exist?,OWN_Membership_FAQ,OWN_Membership_FAQ | OWN_Pillars | OWN_Habits_Playbook,True,True
+Q7,Can the assistant give me medical or financial advice?,OWN_Coaching_Guidelines,OWN_Coaching_Guidelines | OWN_Coaching_Guidelines | OWN_Coaching_Guidelines,True,True
+Q8,What is OWN's mission?,OWN_Membership_FAQ,OWN_Membership_FAQ | OWN_Manifesto | OWN_Membership_FAQ,True,True
+Q9,What does Check Your Life mean?,OWN_Manifesto,OWN_App_FAQ | OWN_Manifesto | OWN_Manifesto,True,True
+Q10,What is the best time to start a new habit according to OWN?,OWN_Methodology,OWN_Habits_Playbook | OWN_Methodology | OWN_App_FAQ,True,True
+Q11,How does the app handle offline use?,OWN_App_FAQ,OWN_App_FAQ | OWN_Membership_FAQ | OWN_App_FAQ,True,True
+Q12,What is OWN's return policy for merch?,NONE,OWN_Coaching_Guidelines | OWN_Membership_FAQ | OWN_Membership_FAQ,False,

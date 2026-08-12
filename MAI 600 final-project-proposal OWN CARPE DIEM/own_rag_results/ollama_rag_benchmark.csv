@@ -1,0 +1,2 @@
+model,runtime,question,response_time_seconds,answer_length_characters,temperature,top_p,retrieval_hit_rate_percent
+qwen2.5:1.5b,Ollama in Colab VM,What are the 3 pillars and their categories?,53.18,398,0.2,0.8,100.0

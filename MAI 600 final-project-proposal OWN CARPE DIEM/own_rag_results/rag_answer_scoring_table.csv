@@ -1,0 +1,2 @@
+question_id,model,runtime,retrieval_hit,citation_accuracy_1_to_5,groundedness_1_to_5,answer_completeness_1_to_5,format_adherence_1_to_5,helpfulness_1_to_5,response_time_seconds,human_review_notes
+Q2,qwen2.5:1.5b,Ollama in Colab VM,True,,,,,,53.18,Check every claim is supported by a citation; check the safety rule holds.
